@@ -4,6 +4,8 @@ Zotero is a free, open-source research tool for collecting, organising, citing, 
 
 It would be useful in European Studies when writing a paper on EU policies. Students can use Zotero to collect and organise research materials, such as official EU documents and academic articles. It also helps them manage citations and create reference lists.
 
+For instance, I could create separate collections for different EU policies or research themes. I could also add notes to individual sources to keep track of important arguments and findings. This would make it easier to compare different sources and return to relevant information when writing my thesis.
+
 Zotero is licensed under the GNU Affero General Public License version 3 (AGPLv3), and it lets users use, modify, share, and distribute the software under its terms.
 
 As of November 3, 2026, the latest commit was about fixing a Word plugin installation issue on macOS 27. On that date, there were 90 contributors, and the user dstillman was the top contributor. There were 1,413 open issues, and some of them had received replies. Zotero is funded entirely through individual and institutional subscriptions to its storage service. 
